@@ -1,0 +1,140 @@
+{
+  "mode": "direct",
+  "simulation_only": true,
+  "transport": "real TCP loopback",
+  "sim_tick_s": 1.0,
+  "timeline": [
+    {
+      "step": "no telemetry",
+      "car_b_y": -2.0,
+      "action": "HOLD",
+      "reason": "missing_or_stale_car_a"
+    },
+    {
+      "step": "A x=-4",
+      "car_b_y": -2.0,
+      "action": "HOLD",
+      "reason": "car_a_not_clear"
+    },
+    {
+      "step": "A x=-2",
+      "car_b_y": -2.0,
+      "action": "HOLD",
+      "reason": "car_a_not_clear"
+    },
+    {
+      "step": "A x=0",
+      "car_b_y": -2.0,
+      "action": "HOLD",
+      "reason": "car_a_not_clear"
+    },
+    {
+      "step": "A x=2",
+      "car_b_y": -2.0,
+      "action": "HOLD",
+      "reason": "car_a_not_clear"
+    },
+    {
+      "step": "A x=4",
+      "car_b_y": -1.2,
+      "action": "PROCEED",
+      "reason": "car_a_clear"
+    },
+    {
+      "step": "A x=5",
+      "car_b_y": -0.4,
+      "action": "PROCEED",
+      "reason": "car_a_clear"
+    },
+    {
+      "step": "A x=6",
+      "car_b_y": 0.4,
+      "action": "PROCEED",
+      "reason": "car_a_clear"
+    },
+    {
+      "step": "A x=7",
+      "car_b_y": 1.2,
+      "action": "PROCEED",
+      "reason": "car_a_clear"
+    },
+    {
+      "step": "A x=8",
+      "car_b_y": 2.0,
+      "action": "PROCEED",
+      "reason": "car_a_clear"
+    },
+    {
+      "step": "A x=9",
+      "car_b_y": 2.8,
+      "action": "PROCEED",
+      "reason": "car_a_clear"
+    },
+    {
+      "step": "A silent / stale",
+      "car_b_y": 2.8,
+      "action": "HOLD",
+      "reason": "missing_or_stale_car_a"
+    }
+  ],
+  "twin": {
+    "api_version": 1,
+    "intersection_id": "I-01",
+    "entities": {
+      "car-2": {
+        "entity_id": "car-2",
+        "session_id": "4b5f24af-a77e-4649-9802-9866cb7e4ba6",
+        "pose": {
+          "decision": "HOLD",
+          "reason": "missing_or_stale_car_a",
+          "sim_tick_s": 1.0,
+          "simulation": true,
+          "speed": 0.0,
+          "x": 0.0,
+          "y": 2.8,
+          "yaw": 1.57079632679
+        },
+        "state_seq": 12,
+        "last_seq": 12,
+        "sent_ts": 1796076109.4679816,
+        "connected": true,
+        "stale": false,
+        "state_age_s": 0.08428656430135106
+      },
+      "car-1": {
+        "entity_id": "car-1",
+        "session_id": "6e49aec8-93e2-4d7f-922c-17cbd8b53cd1",
+        "pose": {
+          "sim_tick_s": 1.0,
+          "simulation": true,
+          "speed": 1.0,
+          "x": 9.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "state_seq": 10,
+        "last_seq": 10,
+        "sent_ts": 1796076108.68049,
+        "connected": false,
+        "stale": true,
+        "state_age_s": 0.8717784856092976
+      }
+    }
+  },
+  "traffic_event_count": 22,
+  "metrics": {
+    "api_version": 1,
+    "counters": {
+      "transport_log": 3,
+      "tx_attempt": 45,
+      "rx_request": 45,
+      "applied": 44,
+      "rx_result": 45,
+      "ack_received": 44,
+      "ack_dropped_test": 1,
+      "tx_error": 1,
+      "retry": 1
+    }
+  },
+  "result": "PASS"
+}

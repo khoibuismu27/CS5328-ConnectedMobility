@@ -1,0 +1,232 @@
+{"ts": 1796076105.1363974, "event": "transport_log", "node": "car-1", "detail": "[car-1] listening on 127.0.0.1:43857"}
+{"ts": 1796076105.1368508, "event": "transport_log", "node": "car-2", "detail": "[car-2] listening on 127.0.0.1:44211"}
+{"ts": 1796076105.1371198, "event": "transport_log", "node": "central", "detail": "[central] listening on 127.0.0.1:45133"}
+{"ts": 1796076105.1378508, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 1, "attempt": 1}
+{"ts": 1796076105.1386523, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 1, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 1, "sent_ts": 1796076105.1377013, "body": {"decision": "HOLD", "reason": "missing_or_stale_car_a", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": -2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.1387663, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 1}
+{"ts": 1796076105.1388643, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 1, "attempt": 1}
+{"ts": 1796076105.139808, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 1, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 1, "sent_ts": 1796076105.1377013, "body": {"decision": "HOLD", "reason": "missing_or_stale_car_a", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": -2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.1399064, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 1}
+{"ts": 1796076105.139929, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 1, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.140166, "event": "ack_received", "target": "car-1", "seq": 1, "status": "accepted"}
+{"ts": 1796076105.1402135, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 1, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.1403944, "event": "ack_received", "target": "central", "seq": 1, "status": "accepted"}
+{"ts": 1796076105.2008736, "event": "tx_attempt", "target": "central", "sender": "car-1", "seq": 1, "attempt": 1}
+{"ts": 1796076105.2018917, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 1, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 1, "sent_ts": 1796076105.2006214, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": -4.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.202046, "event": "applied", "receiver": "central", "sender": "car-1", "seq": 1}
+{"ts": 1796076105.2021327, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 1, "attempt": 1}
+{"ts": 1796076105.2028792, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 1, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 1, "sent_ts": 1796076105.2006214, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": -4.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.2029717, "event": "applied", "receiver": "car-2", "sender": "car-1", "seq": 1}
+{"ts": 1796076105.2029936, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 1, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.2030563, "event": "ack_dropped_test", "receiver": "car-2", "seq": 1}
+{"ts": 1796076105.2034535, "event": "tx_error", "target": "car-2", "seq": 1, "detail": "peer closed connection mid-message"}
+{"ts": 1796076105.2035396, "event": "retry", "target": "car-2", "seq": 1}
+{"ts": 1796076105.223766, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 1, "attempt": 2}
+{"ts": 1796076105.2253323, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 1, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 1, "sent_ts": 1796076105.2006214, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": -4.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.225417, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 1, "status": "duplicate", "detail": "already applied and delivered"}
+{"ts": 1796076105.2256994, "event": "ack_received", "target": "car-2", "seq": 1, "status": "duplicate"}
+{"ts": 1796076105.2257562, "event": "rx_result", "receiver": "central", "sender": "car-1", "seq": 1, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.225993, "event": "ack_received", "target": "central", "seq": 1, "status": "accepted"}
+{"ts": 1796076105.2262352, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 2, "attempt": 1}
+{"ts": 1796076105.2271764, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 2, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 2, "sent_ts": 1796076105.226134, "body": {"decision": "HOLD", "reason": "car_a_not_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": -2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.2272727, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 2}
+{"ts": 1796076105.2273567, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 2, "attempt": 1}
+{"ts": 1796076105.2284594, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 2, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 2, "sent_ts": 1796076105.226134, "body": {"decision": "HOLD", "reason": "car_a_not_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": -2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.2285624, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 2}
+{"ts": 1796076105.2285852, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 2, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.2288015, "event": "ack_received", "target": "car-1", "seq": 2, "status": "accepted"}
+{"ts": 1796076105.2288432, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 2, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.2290592, "event": "ack_received", "target": "central", "seq": 2, "status": "accepted"}
+{"ts": 1796076105.2895355, "event": "tx_attempt", "target": "central", "sender": "car-1", "seq": 2, "attempt": 1}
+{"ts": 1796076105.290422, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 2, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 2, "sent_ts": 1796076105.2892787, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": -2.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.2905316, "event": "applied", "receiver": "central", "sender": "car-1", "seq": 2}
+{"ts": 1796076105.2906566, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 2, "attempt": 1}
+{"ts": 1796076105.2912638, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 2, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 2, "sent_ts": 1796076105.2892787, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": -2.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.291456, "event": "applied", "receiver": "car-2", "sender": "car-1", "seq": 2}
+{"ts": 1796076105.29148, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 2, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.2917979, "event": "ack_received", "target": "car-2", "seq": 2, "status": "accepted"}
+{"ts": 1796076105.2918491, "event": "rx_result", "receiver": "central", "sender": "car-1", "seq": 2, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.2921014, "event": "ack_received", "target": "central", "seq": 2, "status": "accepted"}
+{"ts": 1796076105.292261, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 3, "attempt": 1}
+{"ts": 1796076105.2929409, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 3, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 3, "sent_ts": 1796076105.292178, "body": {"decision": "HOLD", "reason": "car_a_not_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": -2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.2930737, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 3}
+{"ts": 1796076105.2931626, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 3, "attempt": 1}
+{"ts": 1796076105.2938266, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 3, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 3, "sent_ts": 1796076105.292178, "body": {"decision": "HOLD", "reason": "car_a_not_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": -2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.2939348, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 3}
+{"ts": 1796076105.2939582, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 3, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.2941947, "event": "ack_received", "target": "car-1", "seq": 3, "status": "accepted"}
+{"ts": 1796076105.294241, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 3, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.2944074, "event": "ack_received", "target": "central", "seq": 3, "status": "accepted"}
+{"ts": 1796076105.3548381, "event": "tx_attempt", "target": "central", "sender": "car-1", "seq": 3, "attempt": 1}
+{"ts": 1796076105.355795, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 3, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 3, "sent_ts": 1796076105.3546183, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": 0.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.355904, "event": "applied", "receiver": "central", "sender": "car-1", "seq": 3}
+{"ts": 1796076105.35599, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 3, "attempt": 1}
+{"ts": 1796076105.356732, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 3, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 3, "sent_ts": 1796076105.3546183, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": 0.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.356831, "event": "applied", "receiver": "car-2", "sender": "car-1", "seq": 3}
+{"ts": 1796076105.3568544, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 3, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.357127, "event": "ack_received", "target": "car-2", "seq": 3, "status": "accepted"}
+{"ts": 1796076105.3571742, "event": "rx_result", "receiver": "central", "sender": "car-1", "seq": 3, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.3573961, "event": "ack_received", "target": "central", "seq": 3, "status": "accepted"}
+{"ts": 1796076105.3575747, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 4, "attempt": 1}
+{"ts": 1796076105.358569, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 4, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 4, "sent_ts": 1796076105.3574698, "body": {"decision": "HOLD", "reason": "car_a_not_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": -2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.358757, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 4}
+{"ts": 1796076105.3588967, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 4, "attempt": 1}
+{"ts": 1796076105.359486, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 4, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 4, "sent_ts": 1796076105.3574698, "body": {"decision": "HOLD", "reason": "car_a_not_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": -2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.3595726, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 4}
+{"ts": 1796076105.3595936, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 4, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.3597765, "event": "ack_received", "target": "car-1", "seq": 4, "status": "accepted"}
+{"ts": 1796076105.3598146, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 4, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.3600504, "event": "ack_received", "target": "central", "seq": 4, "status": "accepted"}
+{"ts": 1796076105.4206908, "event": "tx_attempt", "target": "central", "sender": "car-1", "seq": 4, "attempt": 1}
+{"ts": 1796076105.4215527, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 4, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 4, "sent_ts": 1796076105.4202325, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": 2.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.4216697, "event": "applied", "receiver": "central", "sender": "car-1", "seq": 4}
+{"ts": 1796076105.4217558, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 4, "attempt": 1}
+{"ts": 1796076105.422339, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 4, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 4, "sent_ts": 1796076105.4202325, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": 2.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.4224598, "event": "applied", "receiver": "car-2", "sender": "car-1", "seq": 4}
+{"ts": 1796076105.4227068, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 4, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.4230418, "event": "ack_received", "target": "car-2", "seq": 4, "status": "accepted"}
+{"ts": 1796076105.4230938, "event": "rx_result", "receiver": "central", "sender": "car-1", "seq": 4, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.4234421, "event": "ack_received", "target": "central", "seq": 4, "status": "accepted"}
+{"ts": 1796076105.4235888, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 5, "attempt": 1}
+{"ts": 1796076105.424182, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 5, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 5, "sent_ts": 1796076105.4235067, "body": {"decision": "HOLD", "reason": "car_a_not_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": -2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.4242792, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 5}
+{"ts": 1796076105.4243693, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 5, "attempt": 1}
+{"ts": 1796076105.425168, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 5, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 5, "sent_ts": 1796076105.4235067, "body": {"decision": "HOLD", "reason": "car_a_not_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": -2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.4253876, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 5}
+{"ts": 1796076105.4254146, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 5, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.4256172, "event": "ack_received", "target": "car-1", "seq": 5, "status": "accepted"}
+{"ts": 1796076105.4256582, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 5, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.4258652, "event": "ack_received", "target": "central", "seq": 5, "status": "accepted"}
+{"ts": 1796076105.4863334, "event": "tx_attempt", "target": "central", "sender": "car-1", "seq": 5, "attempt": 1}
+{"ts": 1796076105.4872246, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 5, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 5, "sent_ts": 1796076105.4860835, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": 4.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.4873285, "event": "applied", "receiver": "central", "sender": "car-1", "seq": 5}
+{"ts": 1796076105.487411, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 5, "attempt": 1}
+{"ts": 1796076105.4880981, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 5, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 5, "sent_ts": 1796076105.4860835, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 2.0, "x": 4.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.4881976, "event": "applied", "receiver": "car-2", "sender": "car-1", "seq": 5}
+{"ts": 1796076105.4882214, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 5, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.4884646, "event": "ack_received", "target": "car-2", "seq": 5, "status": "accepted"}
+{"ts": 1796076105.4885085, "event": "rx_result", "receiver": "central", "sender": "car-1", "seq": 5, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.4887352, "event": "ack_received", "target": "central", "seq": 5, "status": "accepted"}
+{"ts": 1796076105.4888978, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 6, "attempt": 1}
+{"ts": 1796076105.489432, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 6, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 6, "sent_ts": 1796076105.48881, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": -1.2, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.4895673, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 6}
+{"ts": 1796076105.4896557, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 6, "attempt": 1}
+{"ts": 1796076105.4901476, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 6, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 6, "sent_ts": 1796076105.48881, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": -1.2, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.490386, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 6}
+{"ts": 1796076105.4904149, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 6, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.4906652, "event": "ack_received", "target": "car-1", "seq": 6, "status": "accepted"}
+{"ts": 1796076105.4907143, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 6, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.4908876, "event": "ack_received", "target": "central", "seq": 6, "status": "accepted"}
+{"ts": 1796076105.551284, "event": "tx_attempt", "target": "central", "sender": "car-1", "seq": 6, "attempt": 1}
+{"ts": 1796076105.5521133, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 6, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 6, "sent_ts": 1796076105.5510752, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 1.0, "x": 5.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.5522156, "event": "applied", "receiver": "central", "sender": "car-1", "seq": 6}
+{"ts": 1796076105.5522995, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 6, "attempt": 1}
+{"ts": 1796076105.5528705, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 6, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 6, "sent_ts": 1796076105.5510752, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 1.0, "x": 5.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.5529666, "event": "applied", "receiver": "car-2", "sender": "car-1", "seq": 6}
+{"ts": 1796076105.5529904, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 6, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.5532358, "event": "ack_received", "target": "car-2", "seq": 6, "status": "accepted"}
+{"ts": 1796076105.553278, "event": "rx_result", "receiver": "central", "sender": "car-1", "seq": 6, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.5535347, "event": "ack_received", "target": "central", "seq": 6, "status": "accepted"}
+{"ts": 1796076105.5537024, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 7, "attempt": 1}
+{"ts": 1796076105.5542426, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 7, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 7, "sent_ts": 1796076105.5536103, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": -0.3999999999999999, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.5543296, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 7}
+{"ts": 1796076105.5544128, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 7, "attempt": 1}
+{"ts": 1796076105.5551088, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 7, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 7, "sent_ts": 1796076105.5536103, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": -0.3999999999999999, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.5551946, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 7}
+{"ts": 1796076105.5552151, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 7, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.5554237, "event": "ack_received", "target": "car-1", "seq": 7, "status": "accepted"}
+{"ts": 1796076105.5554724, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 7, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.5556679, "event": "ack_received", "target": "central", "seq": 7, "status": "accepted"}
+{"ts": 1796076105.616146, "event": "tx_attempt", "target": "central", "sender": "car-1", "seq": 7, "attempt": 1}
+{"ts": 1796076105.6169324, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 7, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 7, "sent_ts": 1796076105.6158457, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 1.0, "x": 6.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.6171002, "event": "applied", "receiver": "central", "sender": "car-1", "seq": 7}
+{"ts": 1796076105.6171944, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 7, "attempt": 1}
+{"ts": 1796076105.6179047, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 7, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 7, "sent_ts": 1796076105.6158457, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 1.0, "x": 6.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.61804, "event": "applied", "receiver": "car-2", "sender": "car-1", "seq": 7}
+{"ts": 1796076105.6180677, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 7, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.6184225, "event": "ack_received", "target": "car-2", "seq": 7, "status": "accepted"}
+{"ts": 1796076105.6184745, "event": "rx_result", "receiver": "central", "sender": "car-1", "seq": 7, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.6187458, "event": "ack_received", "target": "central", "seq": 7, "status": "accepted"}
+{"ts": 1796076105.6188982, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 8, "attempt": 1}
+{"ts": 1796076105.6200554, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 8, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 8, "sent_ts": 1796076105.6188118, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": 0.40000000000000013, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.6201553, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 8}
+{"ts": 1796076105.620249, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 8, "attempt": 1}
+{"ts": 1796076105.6215339, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 8, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 8, "sent_ts": 1796076105.6188118, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": 0.40000000000000013, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.6216452, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 8}
+{"ts": 1796076105.621692, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 8, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.6219528, "event": "ack_received", "target": "car-1", "seq": 8, "status": "accepted"}
+{"ts": 1796076105.622022, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 8, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.6222703, "event": "ack_received", "target": "central", "seq": 8, "status": "accepted"}
+{"ts": 1796076105.6827686, "event": "tx_attempt", "target": "central", "sender": "car-1", "seq": 8, "attempt": 1}
+{"ts": 1796076105.6836636, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 8, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 8, "sent_ts": 1796076105.6824808, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 1.0, "x": 7.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.6837678, "event": "applied", "receiver": "central", "sender": "car-1", "seq": 8}
+{"ts": 1796076105.6838472, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 8, "attempt": 1}
+{"ts": 1796076105.6845918, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 8, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 8, "sent_ts": 1796076105.6824808, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 1.0, "x": 7.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.684697, "event": "applied", "receiver": "car-2", "sender": "car-1", "seq": 8}
+{"ts": 1796076105.6847196, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 8, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.6849365, "event": "ack_received", "target": "car-2", "seq": 8, "status": "accepted"}
+{"ts": 1796076105.6850896, "event": "rx_result", "receiver": "central", "sender": "car-1", "seq": 8, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.6853025, "event": "ack_received", "target": "central", "seq": 8, "status": "accepted"}
+{"ts": 1796076105.6854618, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 9, "attempt": 1}
+{"ts": 1796076105.685941, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 9, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 9, "sent_ts": 1796076105.6853755, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": 1.2000000000000002, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.6860878, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 9}
+{"ts": 1796076105.6861734, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 9, "attempt": 1}
+{"ts": 1796076105.6866581, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 9, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 9, "sent_ts": 1796076105.6853755, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": 1.2000000000000002, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.6867473, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 9}
+{"ts": 1796076105.686769, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 9, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.6869605, "event": "ack_received", "target": "car-1", "seq": 9, "status": "accepted"}
+{"ts": 1796076105.687023, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 9, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.687223, "event": "ack_received", "target": "central", "seq": 9, "status": "accepted"}
+{"ts": 1796076105.7476556, "event": "tx_attempt", "target": "central", "sender": "car-1", "seq": 9, "attempt": 1}
+{"ts": 1796076105.7523193, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 9, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 9, "sent_ts": 1796076105.7474053, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 1.0, "x": 8.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.752449, "event": "applied", "receiver": "central", "sender": "car-1", "seq": 9}
+{"ts": 1796076105.7525423, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 9, "attempt": 1}
+{"ts": 1796076105.753236, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 9, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 9, "sent_ts": 1796076105.7474053, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 1.0, "x": 8.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.7533386, "event": "applied", "receiver": "car-2", "sender": "car-1", "seq": 9}
+{"ts": 1796076105.7533615, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 9, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.7536147, "event": "ack_received", "target": "car-2", "seq": 9, "status": "accepted"}
+{"ts": 1796076105.7536588, "event": "rx_result", "receiver": "central", "sender": "car-1", "seq": 9, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.7538862, "event": "ack_received", "target": "central", "seq": 9, "status": "accepted"}
+{"ts": 1796076105.754074, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 10, "attempt": 1}
+{"ts": 1796076105.754613, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 10, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 10, "sent_ts": 1796076105.753959, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": 2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.754713, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 10}
+{"ts": 1796076105.7548268, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 10, "attempt": 1}
+{"ts": 1796076105.7554903, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 10, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 10, "sent_ts": 1796076105.753959, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": 2.0, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.755581, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 10}
+{"ts": 1796076105.7556093, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 10, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.7588189, "event": "ack_received", "target": "car-1", "seq": 10, "status": "accepted"}
+{"ts": 1796076105.7588742, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 10, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.7591293, "event": "ack_received", "target": "central", "seq": 10, "status": "accepted"}
+{"ts": 1796076105.8195465, "event": "tx_attempt", "target": "central", "sender": "car-1", "seq": 10, "attempt": 1}
+{"ts": 1796076105.8207214, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 10, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 10, "sent_ts": 1796076105.8193092, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 1.0, "x": 9.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.8208268, "event": "applied", "receiver": "central", "sender": "car-1", "seq": 10}
+{"ts": 1796076105.8211517, "event": "tx_attempt", "target": "car-2", "sender": "car-1", "seq": 10, "attempt": 1}
+{"ts": 1796076105.8217938, "event": "rx_request", "receiver": "car-2", "peer": "127.0.0.1", "sender": "car-1", "session": "74e688e0-2c2f-46ab-b78e-6171d4f950bc", "seq": 10, "message": {"msg_type": "state", "sender_id": "car-1", "seq": 10, "sent_ts": 1796076105.8193092, "body": {"sim_tick_s": 1.0, "simulation": true, "speed": 1.0, "x": 9.0, "y": 0.0, "yaw": 0.0}, "schema_version": 0}}
+{"ts": 1796076105.8219147, "event": "applied", "receiver": "car-2", "sender": "car-1", "seq": 10}
+{"ts": 1796076105.821938, "event": "rx_result", "receiver": "car-2", "sender": "car-1", "seq": 10, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.8222198, "event": "ack_received", "target": "car-2", "seq": 10, "status": "accepted"}
+{"ts": 1796076105.822268, "event": "rx_result", "receiver": "central", "sender": "car-1", "seq": 10, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.82248, "event": "ack_received", "target": "central", "seq": 10, "status": "accepted"}
+{"ts": 1796076105.8227117, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 11, "attempt": 1}
+{"ts": 1796076105.8232474, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 11, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 11, "sent_ts": 1796076105.822554, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": 2.8, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.8233385, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 11}
+{"ts": 1796076105.82342, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 11, "attempt": 1}
+{"ts": 1796076105.8242233, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 11, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 11, "sent_ts": 1796076105.822554, "body": {"decision": "PROCEED", "reason": "car_a_clear", "sim_tick_s": 1.0, "simulation": true, "speed": 0.8, "x": 0.0, "y": 2.8, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076105.8243132, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 11}
+{"ts": 1796076105.8243346, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 11, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.8245575, "event": "ack_received", "target": "car-1", "seq": 11, "status": "accepted"}
+{"ts": 1796076105.8245957, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 11, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076105.8247542, "event": "ack_received", "target": "central", "seq": 11, "status": "accepted"}
+{"ts": 1796076106.6071014, "event": "tx_attempt", "target": "central", "sender": "car-2", "seq": 12, "attempt": 1}
+{"ts": 1796076106.6096492, "event": "rx_request", "receiver": "central", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 12, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 12, "sent_ts": 1796076106.606056, "body": {"decision": "HOLD", "reason": "missing_or_stale_car_a", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": 2.8, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076106.6097622, "event": "applied", "receiver": "central", "sender": "car-2", "seq": 12}
+{"ts": 1796076106.6098502, "event": "tx_attempt", "target": "car-1", "sender": "car-2", "seq": 12, "attempt": 1}
+{"ts": 1796076106.6105194, "event": "rx_request", "receiver": "car-1", "peer": "127.0.0.1", "sender": "car-2", "session": "18f182d1-5f4a-4888-bc7a-c70af1cf90b4", "seq": 12, "message": {"msg_type": "state", "sender_id": "car-2", "seq": 12, "sent_ts": 1796076106.606056, "body": {"decision": "HOLD", "reason": "missing_or_stale_car_a", "sim_tick_s": 1.0, "simulation": true, "speed": 0.0, "x": 0.0, "y": 2.8, "yaw": 1.57079632679}, "schema_version": 0}}
+{"ts": 1796076106.6106436, "event": "applied", "receiver": "car-1", "sender": "car-2", "seq": 12}
+{"ts": 1796076106.6106665, "event": "rx_result", "receiver": "car-1", "sender": "car-2", "seq": 12, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076106.6109397, "event": "ack_received", "target": "car-1", "seq": 12, "status": "accepted"}
+{"ts": 1796076106.6109881, "event": "rx_result", "receiver": "central", "sender": "car-2", "seq": 12, "status": "accepted", "detail": "delivery confirmed"}
+{"ts": 1796076106.611241, "event": "ack_received", "target": "central", "seq": 12, "status": "accepted"}
+{"ts": 1796076106.809333, "event": "transport_log", "node": "central", "detail": "[central] stopped"}
+{"ts": 1796076106.824642, "event": "transport_log", "node": "car-2", "detail": "[car-2] stopped"}
+{"ts": 1796076107.0119388, "event": "transport_log", "node": "car-1", "detail": "[car-1] stopped"}

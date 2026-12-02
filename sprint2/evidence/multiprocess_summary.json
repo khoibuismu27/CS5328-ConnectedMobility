@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "roles": 3,
+  "transport": "separate Python processes, real loopback TCP",
+  "car_b_decisions": [
+    "HOLD",
+    "PROCEED"
+  ],
+  "last_b_y": -0.399999999999999,
+  "event_count": 58
+}

@@ -1,66 +1,56 @@
-# Sprint 1 — Connected Mobility comms
+# Connected Mobility | Team 4
 
-## What maps to which bullet
+**Lyle-CS · CS 5328 Software Engineering · Fall 2026**
 
-| Sprint 1 bullet | Files |
-|---|---|
-| TCP socket layer (car ↔ car) on the lab network | `wire.py`, `node.py` |
-| Message schema v0 + entity/IP registry | `schema.py`, `registry.py` |
-| Central/twin sync channel; log every message | `sync_channel.py` |
-| Repo + skeleton; test/deploy baseline | `test_comms.py`, `demo.py`, this README |
+Connected Mobility is the transportation-device communication subsystem of the Smart City Digital Twin Platform V1.0. Team 4 connects simulated and physical transportation assets to the wider platform. The current Sprint 2 release candidate is **simulation-only** and uses actual TCP sockets.
 
-## Run it
+## Current release — Sprint 2
+
+- Cooperative intersection demonstration: Car B holds, proceeds after fresh Car A telemetry clears the intersection, and holds on stale data.
+- Versioned TCP RPC with correlated acknowledgments, bounded retries, sender sessions, duplicate suppression, and central relay or direct fan-out.
+- Reference Digital Twin, traffic events, dashboard, health and metrics endpoints.
+- Recorded verification: 34 automated tests passed (18 retained regressions + 16 new tests), both communication modes passed, and a three-process loopback smoke test passed.
+
+Live Quanser/QLabs, actual consuming-team services and multi-host deployment remain unverified. This is not a physical vehicle safety controller.
+
+## Repository layout
+
+| Directory | Contents |
+| --- | --- |
+| [sprint1/](sprint1/) | Original Sprint 1 source as previously published on GitHub; preserved unchanged. |
+| [sprint2/](sprint2/) | Standalone Sprint 2 candidate, source, configuration, tests and recorded evidence. |
+| [docs/](docs/) | Sprint 2 review presentation and technical handoff. |
+
+The original root layout is also preserved on the `archive/pre-sprint2` branch. The Sprint 2 source includes the corrected Sprint 1 baseline, not simply a copy of the historical Sprint 1 folder.
+
+## Quick start
+
+Requires Python 3.10+; the runtime uses the standard library. Clone this repository and run:
 
 ```bash
-python test_comms.py      # unit tests for framing + schema (8 tests)
-python demo.py            # full end-to-end run on localhost
-cat messages.jsonl        # the "log every message" output
+cd sprint2
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python demo.py --mode relay --step-delay 0.4 --serve-seconds 30 --output new_evidence
 ```
 
-`demo.py` intentionally injects a duplicate seq, an out-of-order seq, and a
-malformed frame, and makes a sender go silent — so you can watch each one
-handled instead of taking it on faith.
+Open http://127.0.0.1:8080/ while the demonstration runs. Use `--mode direct` to compare the direct path. Use a separate output directory to preserve the committed evidence.
 
-## The bugs
+For configuration, multi-process launch instructions and limitations, see the [Sprint 2 README](sprint2/README.md). Run tests from the `sprint2/` directory to avoid importing the historical Sprint 1 modules.
 
-These are the usual reasons a socket layer "runs on localhost" but won't
-connect on the lab floor, or corrupts the twin once traffic picks up:
+## Integration and documentation
 
-1. **Message framing.** TCP is a byte stream, not messages. Without
-   length-prefix framing (`wire.py`), two messages glue together or one splits.
-   This is almost certainly involved if yours "garbles" messages.
-2. **Partial send/recv.** `send` may send part of the buffer; `recv(n)` returns
-   up to n bytes. Use `sendall` and loop reads until a full frame — both done
-   in `wire.py`.
-3. **Bind address.** `node.py` binds `0.0.0.0`, not `127.0.0.1`. Localhost bind
-   is the classic "works in testing, can't connect on the network" bug.
-4. **`SO_REUSEADDR`.** Set before bind so a restart doesn't hit
-   "Address already in use."
-5. **numpy + NaN in JSON.** Sensor data is numpy float32 (not JSON-serializable
-   by default) and lidar/depth produce NaN/inf (which `json` writes as invalid
-   JSON). `schema.py` coerces to native floats and rejects non-finite values.
-6. **Versioned schema.** Every message carries `schema_version` so v0 can
-   actually evolve.
-7. **Malformed-packet safety.** One bad packet is logged and dropped; the node
-   keeps serving (`node._serve_conn`). It does not crash a car.
-8. **Dedup + ordering.** `sync_channel.py` accepts only strictly-newer sequence
-   numbers per sender.
-9. **Staleness.** Silent senders get flagged via `sweep_stale()`.
-10. **Logging off the hot path.** `MessageLog` writes on a background thread so
-    disk latency stays out of the receive path.
+- [Integration contract](sprint2/INTEGRATION_CONTRACT.md) — cm-rpc/1, HTTP API v1, failure semantics and cross-team responsibilities.
+- [Test report](sprint2/TEST_REPORT.md) and [recorded evidence](sprint2/evidence/).
+- [Sprint 2 technical handoff (Word)](docs/ConnectedMobility_Sprint2_Documentation.docx).
+- [Sprint 2 review (PowerPoint)](docs/ConnectedMobility_Sprint2_Review.pptx).
 
-## Registry: static vs dynamic
+## Roadmap
 
-`registry.py` supports both. Load a static seed with
-`Registry.from_file("registry_seed.json")` (see `registry_seed.example.json`),
-or let entities self-register from `hello` messages. **Your team should decide
-which** — static is simpler for fixed lab assignments; dynamic handles changing
-DHCP addresses. Document the choice in your design.
+Sprint 1: TCP transport, schema, registry and synchronization foundation.  
+Sprint 2: cooperative mobility, relay, retry and integration interfaces.  
+Sprint 3: live integration, lab validation, deployment, hardening and handover.
 
-## What is deliberately NOT here
+Keep this software on a trusted test network. No authentication, TLS, durable delivery or physical actuation support is provided. Agree on the production interface with the other teams before deployment.
 
-- The actual QLabs/PAL twin update — that's `apply_to_twin`, your team's call.
-- Encryption/auth — out of scope for a lab network in Sprint 1; note it as a
-  known gap.
-- A connection pool — this uses connection-per-message for simplicity. Fine for
-  low-rate telemetry; revisit if your update rate is high.
+The Sprint 2 archive and its captured evidence are preserved byte-for-byte; historical documentation describes the status at the time of packaging.

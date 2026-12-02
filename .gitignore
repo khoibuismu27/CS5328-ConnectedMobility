@@ -1,0 +1,38 @@
+# Python caches and packaging
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local environments and IDE settings
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime output (preserve recorded release evidence)
+*.log
+*.jsonl
+new_evidence/
+runtime_evidence/
+!sprint2/evidence/
+!sprint2/evidence/*.log
+!sprint2/evidence/*.jsonl
+
+# Local endpoint configuration
+registry_seed.json
+registry.sprint2.json
+
+# Office temporary files
+~$*

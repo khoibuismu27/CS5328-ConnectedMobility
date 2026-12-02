@@ -1,0 +1,14 @@
+Dashboard: http://127.0.0.1:44991
+{"step": "no telemetry", "car_b_y": -2.0, "action": "HOLD", "reason": "missing_or_stale_car_a"}
+{"step": "A x=-4", "car_b_y": -2.0, "action": "HOLD", "reason": "car_a_not_clear"}
+{"step": "A x=-2", "car_b_y": -2.0, "action": "HOLD", "reason": "car_a_not_clear"}
+{"step": "A x=0", "car_b_y": -2.0, "action": "HOLD", "reason": "car_a_not_clear"}
+{"step": "A x=2", "car_b_y": -2.0, "action": "HOLD", "reason": "car_a_not_clear"}
+{"step": "A x=4", "car_b_y": -1.2, "action": "PROCEED", "reason": "car_a_clear"}
+{"step": "A x=5", "car_b_y": -0.4, "action": "PROCEED", "reason": "car_a_clear"}
+{"step": "A x=6", "car_b_y": 0.4, "action": "PROCEED", "reason": "car_a_clear"}
+{"step": "A x=7", "car_b_y": 1.2, "action": "PROCEED", "reason": "car_a_clear"}
+{"step": "A x=8", "car_b_y": 2.0, "action": "PROCEED", "reason": "car_a_clear"}
+{"step": "A x=9", "car_b_y": 2.8, "action": "PROCEED", "reason": "car_a_clear"}
+{"step": "A silent / stale", "car_b_y": 2.8, "action": "HOLD", "reason": "missing_or_stale_car_a"}
+RELAY DEMO PASS

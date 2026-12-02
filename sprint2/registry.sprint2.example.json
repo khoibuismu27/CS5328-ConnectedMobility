@@ -1,0 +1,5 @@
+[
+  {"entity_id":"central","host":"127.0.0.1","port":9300,"kind":"central"},
+  {"entity_id":"car-1","host":"127.0.0.1","port":9101,"kind":"car"},
+  {"entity_id":"car-2","host":"127.0.0.1","port":9102,"kind":"car"}
+]

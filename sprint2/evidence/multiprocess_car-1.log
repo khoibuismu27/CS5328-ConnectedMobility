@@ -1,0 +1,2 @@
+car-1 listening 127.0.0.1:34321 (relay, simulation only)
+Final counters: {'transport_log': 2, 'tx_attempt': 44, 'rx_request': 44, 'applied': 44, 'rx_result': 44, 'ack_received': 44}
